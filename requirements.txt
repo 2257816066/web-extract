@@ -1,0 +1,4 @@
+# Web Extract Skill for OpenClaw
+# Optional dependency for Scrapling fallback
+
+scrapling>=0.1.0
